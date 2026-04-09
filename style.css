@@ -1,0 +1,308 @@
+
+/* Réglage général de la page */
+body {
+    margin: 0;
+    padding: 0;
+    background: #e9e9e9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+}
+
+/* Conteneur principal */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* En-tête */
+.site-header {
+    background: #d7d78b;
+    border-bottom: 1px solid #777;
+    text-align: center;
+    padding: 8px 0 6px 0;
+}
+
+/* Titre principal */
+.site-title {
+    font-size: 34px;
+    font-weight: 900;
+    color: #000;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* Sous-titre */
+.site-subtitle {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f2fff;
+    display: inline-block;
+}
+
+/* Zone centrale */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 0 40px 0;
+}
+
+/* Boîte extérieure */
+.outer-box {
+    width: 560px;
+    background: transparent;
+    border: 8px solid #0d47b7;
+    border-radius: 4px;
+    padding: 28px 22px 22px 22px;
+}
+
+/* Variantes de couleurs */
+.border-blue {
+    border-color: #0d47b7;
+}
+
+.border-red {
+    border-color: #ff1010;
+}
+
+.border-yellow {
+    border-color: #f0e000;
+}
+
+.border-orange {
+    border-color: #e68a00;
+}
+
+.border-green {
+    border-color: #39d11a;
+}
+
+/* Titre au centre */
+.form-main-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+/* Ligne horizontale */
+.separator {
+    border: none;
+    border-top: 1px solid #8e8e8e;
+    margin: 0 0 14px 0;
+}
+
+/* Fieldset */
+.main-fieldset {
+    border: 1px solid #b4b4b4;
+    padding: 18px 20px 20px 20px;
+    background: #efefef;
+}
+
+/* Légende */
+.main-fieldset legend {
+    font-size: 16px;
+    padding: 0 8px;
+    color: #222;
+}
+
+/* Groupe ligne formulaire */
+.form-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 18px 0;
+}
+
+/* Labels */
+.form-row label {
+    width: 220px;
+    text-align: right;
+    font-size: 18px;
+    font-weight: 700;
+    margin-right: 12px;
+}
+
+/* Inputs */
+.form-row input[type="text"],
+.form-row input[type="password"] {
+    width: 165px;
+    height: 24px;
+    border: 1px solid #b9b9b9;
+    background: #fff;
+    font-size: 14px;
+    padding: 0 4px;
+}
+
+/* Boutons */
+.button-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.btn-blue,
+.btn-gray {
+    min-width: 175px;
+    height: 38px;
+    border: 2px solid #303030;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btn-blue {
+    background: #1e08ff;
+    color: #fff;
+}
+
+.btn-gray {
+    background: #e5e5e5;
+    color: #000;
+}
+
+/* Pied de page */
+.site-footer {
+    background: #d7d78b;
+    border-top: 1px solid #777;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 18px;
+}
+
+
+.game-box {
+    width: 560px;
+}
+
+.game-top-info {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    margin-bottom: 8px;
+}
+
+.info-chip {
+    background: #000;
+    color: #fff;
+    border: 2px solid #a70000;
+    padding: 6px 10px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.game-message {
+    background: #efefcf;
+    border: 1px solid #9f9f77;
+    padding: 14px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.game-instruction {
+    text-align: center;
+    color: #152cff;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.number-bank {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 18px 0 14px 0;
+}
+
+.draggable-number {
+    width: 26px;
+    height: 26px;
+    border: 1px solid #777;
+    background: #f6f6f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: grab;
+    user-select: none;
+}
+
+.drop-instruction {
+    text-align: center;
+    color: #152cff;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 12px 0 22px 0;
+}
+
+.drop-zone-row {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    margin-bottom: 18px;
+}
+
+.drop-zone {
+    width: 52px;
+    height: 52px;
+    border: 2px solid #ff4a4a;
+    border-radius: 4px;
+    background: #efefef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.drop-zone .draggable-number {
+    cursor: pointer;
+}
+
+.small-btn-row {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.small-btn-blue,
+.small-btn-gray {
+    height: 28px;
+    padding: 0 12px;
+    border: 1px solid #444;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.small-btn-blue {
+    background: #1e08ff;
+    color: #fff;
+}
+
+.small-btn-gray {
+    background: #dcdcdc;
+    color: #000;
+}
+
+/* Messages */
+.message-error {
+    text-align: center;
+    color: red;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.message-success {
+    text-align: center;
+    color: green;
+    font-weight: 700;
+    margin-top: 10px;
+}
